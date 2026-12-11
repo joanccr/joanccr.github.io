@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jade.app",
+      "sha256_cert_fingerprints": [
+        "3B:9B:3E:F0:AD:CC:68:87:8E:6E:06:67:AA:B2:A1:6C:CE:8A:33:09:79:69:77:44:F7:A7:36:93:88:37:74:F6"
+      ]
+    }
+  }
+]
