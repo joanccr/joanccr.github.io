@@ -1,11 +1,25 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.jade.app",
       "sha256_cert_fingerprints": [
         "3B:9B:3E:F0:AD:CC:68:87:8E:6E:06:67:AA:B2:A1:6C:CE:8A:33:09:79:69:77:44:F7:A7:36:93:88:37:74:F6"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.misionfamilia.app",
+      "sha256_cert_fingerprints": [
+        "F0:24:48:BC:45:A8:65:CF:5C:5C:0F:D3:11:B0:F9:B6:00:9A:2D:74:54:E9:61:CE:34:6C:50:41:25:F4:A9:4A"
       ]
     }
   }
